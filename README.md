@@ -134,7 +134,7 @@ conda activate myenv
 pip install numpy viser pillow plyfile
 ```
 ### Visualize the data
-
+Note visualization should be run before using [convert.py](convert.py)<br>
 Run:
 
 ```bash
@@ -165,5 +165,6 @@ The main ideas are:
 - infer the coordinate systems from the point clouds and raw trajectory poses
 - convert between PLY, trajectory, and viewer frames with small rotation matrices
 - visualize both the point cloud and camera frustums to verify the math
+- write converter for the desired output
 
 The core transform helper lives in [visualize.py](visualize.py).
